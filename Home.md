@@ -1,5 +1,9 @@
+
 # 使用safari调试iphone上的Hybrid App
 `注意：该调试方案无需借助XCode`
+
+### 
+可以看看《基于XCode模拟器调试JavaScript.docx》
 
 ### 调试前环境准备
 1. 拥有自己对Apple开发者账号及开发者证书（即Development证书）
