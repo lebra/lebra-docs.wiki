@@ -44,8 +44,8 @@ mac上的safari的版本和手机iphone的ios版本是有关系的，具体的�
 iphone数据线连到mac上，打开safari浏览器，运行手机app到要调试到要调试到页面，在safari开发菜单中选择连接的iphone，找到调试的网页，点击就能在safari里面调试了。
 
 其实，真机调试的具体步骤，网上还是有不少文章的。不清楚的可以看看下面这些链接:         
-[safari调试iPhone app web页面](http://www.jianshu.com/p/30de92fa0d0d)
-[利用Safari调试APP WebView界面](http://blog.csdn.net/u010046748/article/details/52981074)   
+* [safari调试iPhone app web页面](http://www.jianshu.com/p/30de92fa0d0d)
+* [利用Safari调试APP WebView界面](http://blog.csdn.net/u010046748/article/details/52981074)   
 
 
 
