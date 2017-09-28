@@ -23,8 +23,10 @@
 关于开发者账号和证书建议你先看看[这篇文章](http://www.jianshu.com/p/01e2b977f177)                 
 
 ### 如何制作证书及上传证书
+    
 如何制作证书参看[这里](http://mobile.yyuap.com/UAPMobile/new/static/instruction.html?cid=18&url=2c948d0858947d5c01589aa78aea000c.md)                   
 
-iuapmobile云编译及证书上传参看[这里](http://mobile.yyuap.com/UAPMobile/new/static/instruction.html?cid=18&url=2c948d0857f959960157f9647c170002.md)       
+iuapmobile云编译及证书上传参看[这里](http://mobile.yyuap.com/UAPMobile/new/static/instruction.html?cid=18&url=2c948d0857f959960157f9647c170002.md)   
+        
 ### 调试前环境准备
 
