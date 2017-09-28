@@ -36,7 +36,15 @@ iuapmobile云编译及证书上传参看[这里](http://mobile.yyuap.com/UAPMobi
 mac上的safari的版本和手机iphone的ios版本是有关系的，具体的这里就不详细赘述了，总之一句话，不要让mac上的safari版本和iphone上的ios版本差的太大，例如iPhone的ios版本为`11.x.x`，mac上safari版本为`9.0.x`，亲测就不行，safari在［开发］找不到iphone，无法调试，但是iphone的ios为`10.x.x`或`9.x.x`的话，就可以正常调试。
 
 #### 真机调试的具体步骤
-其实，真机调试的具体步骤，网上还是有不少文章的。例如:[这篇文章](http://www.jianshu.com/p/01e2b977f177)   
+1. ｀Safari开启开发功能｀    
+打开Safari偏好设置，选中“高级菜单“，在页面最下方看到“在菜单中显示开发菜单”的复选框，在复选框内打钩，这样设置完毕就能在Safari菜单中看到开发菜单了
+1. ｀iphone开启调试｀    
+打开手机进入设置->Safari->高级（最下面）->Web检查器打开，JavaScript开关打开
+1. ｀iphone连接mac后使用safari调试｀
+iphone数据线连到mac上，打开safari浏览器，运行手机app到要调试到要调试到页面，在safari开发菜单中选择连接的iphone，找到调试的网页，点击就能在Safari里面调试了。
+
+其实，真机调试的具体步骤，网上还是有不少文章的。例如:    
+[利用Safari调试APP WebView界面](http://blog.csdn.net/u010046748/article/details/52981074)   
 
 
 
