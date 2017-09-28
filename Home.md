@@ -1,5 +1,5 @@
 # safari调试iphone上的app
-注意：改调试方案无需借助XCode
+`注意：改调试方案无需借助XCode`
 
 ### 调试前环境准备
 1. Apple开发这账号及证书
