@@ -1,9 +1,9 @@
-# 使用safari调试iphone上的app
-`注意：改调试方案无需借助XCode`
+# 使用safari调试iphone上的Hybrid App
+`注意：该调试方案无需借助XCode`
 
 ### 调试前环境准备
-1. Apple开发者账号及证书
-1. Mac及safari浏览器
+1. 拥有自己对Apple开发者账号及开发者证书（即Development证书）
+1. Mac及safari浏览器（随OSX自带的即可）
 1. 真机（iphone）一台
 1. 真迹数据线，用于连接真机和Mac
 
@@ -11,17 +11,18 @@
 基于safari对真机调试过程大致分为如下步骤：
               
 1. 制作自己的证书
-1. 上传自己的证书
-1. 使用自己的证书进行云打包
+1. 上传自己的证书至打包服务器
+1. 使用自己的证书对代码工程进行云打包
 1. 安装打包好的app至iphone
 1. iphone连接mac，使用safari进行调试
 
 ### 开发者账号和证书的说明
-一个开发团队（组织或个人）应有自己的开发者账号和开发者证书             
-为什么需要有自己的账号和证书？                     
-因为开发出来的app这能保证顺利上架AppStore并属于你的资产。                        
+一个开发团队（组织或个人）应有自己的开发者账号和开发者证书。证书分为Development和Production证书，前者用于开发调试等，后者用于正式发布app并上架AppStore使用。                 
+`有人要问为什么需要有自己的账号和证书？`                     
+一句话，这就是App开发规范，这也保证了你的团队（或个人）开发出来的app能上架AppStore并仅仅属于你的资产。                            
 关于开发者账号和证书建议你先看看[这篇文章](http://www.jianshu.com/p/01e2b977f177)                 
-
+`注意，调试的时候必须使用开发者证书（即Development证书）`
+    
 ### 如何制作证书及上传证书
     
 如何制作证书参看[这里](http://mobile.yyuap.com/UAPMobile/new/static/instruction.html?cid=18&url=2c948d0858947d5c01589aa78aea000c.md)                   
