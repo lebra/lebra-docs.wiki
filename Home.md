@@ -40,7 +40,8 @@
 * ### 先说一下真机调试的坑（特别注意）
 只有使用自己的开发者证书打出来打app，安装到手机后，才可以借助safari进行调试。    
 这里需要说明的是：    
-mac上的safari的版本和手机iphone的ios版本是有关系的，具体的这里就不详细赘述了，总之一句话，不要让mac上的safari版本和iphone上的ios版本差的太大，例如iPhone的ios版本为`11.x.x`，mac上safari版本为`9.0.x`，亲测就不行，safari在［开发］找不到iphone，无法调试，但是iphone的ios为`10.x.x`或`9.x.x`的话，就可以正常调试。
+`mac上的safari的版本和手机iphone的ios版本是有关系的`。    
+具体的这里就不详细赘述了，总之一句话，不要让mac上的safari版本和iphone上的ios版本差的太大，例如iPhone的ios版本为`11.x.x`，mac上safari版本为`9.0.x`，亲测就不行，safari在［开发］找不到iphone，无法调试，但是iphone的ios为`10.x.x`或`9.x.x`的话，就可以正常调试。
 
 * ### 真机调试的具体步骤
 1. `safari打开开发功能`    
@@ -53,6 +54,14 @@ iphone数据线连到mac上，打开safari浏览器，运行手机app到要调�
 其实，真机调试的具体步骤，网上还是有不少文章的。不清楚的可以看看下面这些链接:         
 * [safari调试iPhone app web页面](http://www.jianshu.com/p/30de92fa0d0d)
 * [利用Safari调试APP WebView界面](http://blog.csdn.net/u010046748/article/details/52981074)   
+
+## 调试中的注意事项（程序员的血泪史）
+* 一定要使用开发者（Development）证书打包APP，不能使用Puduction证书
+* safari浏览器如果始终不现实iphone一级菜单，可以检查一下是不是safari版本和ios版本差的过大造成的兼容问题
+* 只有app打开的页面才能在safari中看到
+* 如果先调试页面初始化、加载等逻辑，应先打js断点，然后通过safari的刷新功能来使页面重新加载进而调试
+* 只能调试web页面，不能调试原生的UI
+* 多看看safari提供的调试功能很有必要
 
 
 
